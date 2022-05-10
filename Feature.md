@@ -15,12 +15,7 @@
 
 ### Acceptance Test
 
-| Case No.  | Case Name | Case description  | Input | Expected result | Test Result |
-| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 | Register Success  | ทำการลงทะเบียนฉีดวัคซีนได้สำเร็จ |ทำการกรอกข้อมูลตรงเงื่อนไข | แสดงข้อความว่า "ลงทะเบียนสำเร็จ" |   |
-| 2 |  Register Failed  | ลงทะเบียนไม่สำเร็จเนื่องจากกรอกบัตรประชาชนไม่ครบ | กรอกบัตรประชาชนไม่ครบตามกำหนด | แสดงข้อความว่า "กรุณากรอกข้อมูลให้ถูกต้อง"| |
-| 3 | Register Failed  | ลงทะเบียนไม่สำเร็จเนื่องจากกรอกโทรศัพท์ไม่ครบ | กรอกเบอร์มือถือไม่ครบตามกำหนด | แสดงข้อความว่า "กรุณากรอกข้อมูลให้ถูกต้อง" |
-| 3 | Register Failed  | ลงทะเบียนไม่สำเร็จเนื่องจากใส่ข้อมูลตามช่องไม่ครบ | ใส่ข้อมูลที่เป็น Dropdown ไม่ครบ | แสดงข้อความว่า "กรุณากรอกข้อมูลให้ถูกต้อง" |
+- [Acceptance Test](https://docs.google.com/spreadsheets/d/1xTp4667V6rp1MVMm1pccm_YNg7VUZCzgsLd7vQfdIYM/edit#gid=0) 
 
 ### Project Management Tools
 - [Jira Software](https://62070205.atlassian.net/jira/software/projects/SF/boards/1) 
