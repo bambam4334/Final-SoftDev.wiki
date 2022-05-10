@@ -58,16 +58,16 @@ Backend : Jest
 ### Technical
 
 #### Frontend
-- UI Design : Axure RP 10
+- UI Design - Axure RP 10
 - Coding - Vue.js HTML Node.js JavaScript
 - Styling - Bootstrap 5
 - Testing - Cypress 
 
 #### Backend
-- Test API : POSTMAN
+- Test API - POSTMAN
 - Deployment - Docker
-- Database : MySQL
-- Testing : Jest 
+- Database - MySQL
+- Testing - Jest 
 
 
 --------------------------
