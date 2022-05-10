@@ -43,7 +43,7 @@ Backend : Jest
 
  
 #### Integration Testing
-1. ในหน้า Register ทำการตรวจขสอบการลงทะเบียนเข้าใช้งาน
+1. ในหน้า Register ทำการตรวจสอบการลงทะเบียนเข้าใช้งาน
 
 #### E2E Testing
 1. นำการทดสอบของ Unit และ Integration มาทดสอบร่วมกัน
