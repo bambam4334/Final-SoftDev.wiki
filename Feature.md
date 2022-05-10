@@ -4,6 +4,15 @@
 
 <img src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/UI%20Flow.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/UI%20Flow.png" width="780" height="310"/>
 
+### UI Flow
+
+<img src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/1.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/1.png" width="780" height="310"/>
+
+
+
+<img src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/2.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/2.png" width="780" height="310"/>
+
+
 #### Detail
 1. User เข้ามายังหน้า Main Page User ทำกาารลงทะเบียนการฉีดวัคซีนโดยการเลือกสถานที่ที่จะฉีดวัคซีน
 2. User เข้ามายังหน้า Register Page และทำการกรอกข้อมูลส่วนตัว 
