@@ -1,6 +1,6 @@
 ## Feature ลงทะเบียนการฉีดวัคซีน
 
-### UI FLOW
+### User Flow
 
 <img src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/UI%20Flow.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Final-SoftDev/main/Pics/UI%20Flow.png" width="780" height="310"/>
 
