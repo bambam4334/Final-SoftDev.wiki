@@ -53,6 +53,22 @@ Backend : Jest
 #### Integration Testing 
 1. ตรวจสอบการดึงข้อมูล API ที่จะมาแสดงผลออกมาในหน้า Info Page
 
+------------
+### Technical
+
+#### Frontend
+- UI Design : Axure RP 10
+- Coding - Vue.js HTML Node.js JavaScript
+- Styling - Bootstrap 5
+- Testing - Cypress 
+
+#### Backend
+- Test API : POSTMAN
+- Deployment - Docker
+- Database : MySQL
+- Testing : Jest 
+
+
 --------------------------
 ### Project Management Tools
 - [Jira Software](https://62070205.atlassian.net/jira/software/projects/SF/boards/1) 
